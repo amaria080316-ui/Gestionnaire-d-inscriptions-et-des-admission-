@@ -1,0 +1,22 @@
+# Jeu d'essai : 2 classes, 3 matieres, 6 etudiants
+MATIERE;Mathematiques;4
+MATIERE;Francais;3
+MATIERE;Anglais;2
+ETUDIANT;E001;Dupont;Jean;3eme
+NOTE;E001;Mathematiques;14.5
+NOTE;E001;Francais;12
+ETUDIANT;E002;Martin;Claire;3eme
+NOTE;E002;Mathematiques;17
+NOTE;E002;Anglais;15.5
+ETUDIANT;E003;Bernard;Paul;3eme
+NOTE;E003;Mathematiques;9
+NOTE;E003;Francais;11
+NOTE;E003;Anglais;13
+ETUDIANT;E004;Petit;Sophie;2nde
+NOTE;E004;Mathematiques;18
+NOTE;E004;Francais;16
+NOTE;E004;Anglais;14
+ETUDIANT;E005;Robert;Luc;2nde
+NOTE;E005;Mathematiques;8
+NOTE;E005;Francais;10.5
+ETUDIANT;E006;Durand;Emma;2nde
